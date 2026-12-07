@@ -1,0 +1,15 @@
+# Base de données personnelle (offres déjà vues)
+data/memoire.db
+
+# Offres téléchargées depuis Adzuna (à ne pas republier)
+data/offres_adzuna.json
+
+# Rapports générés à chaque lancement
+rapports/
+
+# Fichiers techniques créés automatiquement par Python
+__pycache__/
+*.pyc
+
+# Fichier de secrets, au cas où il y en aurait un un jour
+.env

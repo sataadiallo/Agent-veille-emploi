@@ -1,0 +1,9 @@
+{
+  "nom": "Diallo",
+  "prenom":  "Aïssatou",
+  "competences": ["Power BI", "SQL", "Python", "Excel", "DAX", "Power Query"],
+  "ville": "Paris",
+  "contrats": ["CDI"],
+  "annees_experience": 1,
+  "postes_vises": ["business analyst", "data analyst", "consultant BI"]
+}
